@@ -32,7 +32,7 @@
 
 ### GitHub stats
 
-<img src="assets/stats.svg?v=a2c555e99367" alt="Automatically refreshed GitHub contribution, repository, streak, and follower statistics" width="100%">
+<img src="assets/stats.svg?v=4cc9b2b778d0" alt="Automatically refreshed GitHub contribution, repository, streak, and follower statistics" width="100%">
 
 <img src="assets/divider.svg" alt="" width="100%">
 
